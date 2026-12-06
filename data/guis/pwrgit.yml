@@ -1,0 +1,12 @@
+---
+name: "PwrGit"
+project_url: "https://pwrgit.com"
+image_tag: "images/guis/pwrgit@2x.png"
+platforms:
+  - "Windows"
+  - "Mac"
+  - "Linux"
+price: "Free"
+license: "MIT"
+order: 61
+---
